@@ -1,0 +1,26 @@
+print("=" * 50)
+            print(f"Contents of '{filename}':")
+            print("=" * 50)
+            print(content)
+            print("=" * 50)
+            
+    except FileNotFoundError:
+        print(f"Error: The file '{filename}' was not found.")
+    except PermissionError:
+        print(f"Error: Permission denied to read '{filename}'.")
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
+
+def main():
+    """Main function to run the program."""
+    # Get filename from user
+    filename = input("Enter the name of the text file to read: ")
+    
+    # Read and display the file
+    read_file(filename)
+
+
+# Run the program
+if __name__ == "__main__":
+    main()
